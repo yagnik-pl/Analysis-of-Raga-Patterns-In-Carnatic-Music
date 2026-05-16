@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Model files (too large for GitHub)
+*.joblib
+
+# Audio / WAV files (data augmentation & test data)
+dataset/Data_Augmentation/
+test-data/
+
+# Raw feature dataset (too large, long paths - processed CSVs in outputs/ are kept)
+indian_art_raga_workbench/dataset/
+
+# Intermediate / duplicate outputs at root level
+raga_audio_features.csv
+raga_audio_features_clean.csv
+raga_audio_metrics.json
+raga_audio_metrics_clean.json
+raga_audio_removed_rows.csv
+raga_wav_labels.csv
+raga_wav_labels_clean.csv
+
+# macOS junk
+__MACOSX/
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+Desktop.ini
